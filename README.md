@@ -127,10 +127,12 @@ Run the unit test suite (standard library `unittest`, no extra packages needed):
 python3 -m unittest discover -s tests -v
 ```
 
-Validate the Antigravity plugin manifest, hooks, and skill:
+Validate the Antigravity plugin manifest, hooks, skill, and marketplace catalog:
 
 ```bash
 agy plugin validate . --strict --json
+agy plugin validate marketplace.json --strict --json
+agy plugin validate https://github.com/redvulps/agy-cli-monitor --strict --json
 ```
 
 ## License

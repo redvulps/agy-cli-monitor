@@ -1,0 +1,18 @@
+{
+  "name": "redvulps-agy-plugins",
+  "owner": {
+    "name": "Fabio Pereira"
+  },
+  "plugins": [
+    {
+      "name": "agy-cli-monitor",
+      "displayName": "AGY CLI Monitor",
+      "description": "Persistent terminal sidebar and cost/quota monitor for Antigravity CLI (Python stdlib)",
+      "version": "0.1.0",
+      "source": {
+        "url": "https://github.com/redvulps/agy-cli-monitor/releases/download/v0.1.0/agy-cli-monitor-0.1.0.zip",
+        "sha256": "5a88c29b8d2c0c03b2e0d3c8963803e6a0de002c1350d06620ad8339008fcca4"
+      }
+    }
+  ]
+}
