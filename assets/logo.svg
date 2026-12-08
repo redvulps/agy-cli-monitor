@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>agy-cli-monitor-logo</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path id="bg-squircle" d="M102 0 L410 0 C466.333 0 512 45.667 512 102 L512 410 C512 466.333 466.333 512 410 512 L102 512 C45.667 512 0 466.333 0 410 L0 102 C0 45.667 45.667 0 102 0 Z" fill="#1e2339"/>
+    <path id="arc-1" d="M295.92 68.2 C315.627 72.387 334.551 79.649 352 89.72" fill="none" stroke="#828df6" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path id="arc-2" d="M422.28 160 C432.351 177.449 439.613 196.373 443.8 216.08" fill="none" stroke="#9ba0b3" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path id="arc-3" d="M443.8 295.92 C439.613 315.627 432.351 334.551 422.28 352" fill="none" stroke="#828df6" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path id="arc-4" d="M352 422.28 C334.551 432.351 315.627 439.613 295.92 443.8" fill="none" stroke="#9ba0b3" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path id="arc-5" d="M216.08 443.8 C196.373 439.613 177.449 432.351 160 422.28" fill="none" stroke="#828df6" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path id="arc-6" d="M89.72 352 C79.649 334.551 72.387 315.627 68.2 295.92" fill="none" stroke="#9ba0b3" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path id="arc-7" d="M68.2 216.08 C72.387 196.373 79.649 177.449 89.72 160" fill="none" stroke="#828df6" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <path id="arc-8" d="M160 89.72 C177.449 79.649 196.373 72.387 216.08 68.2" fill="none" stroke="#9ba0b3" stroke-width="6.5" stroke-linecap="round" stroke-miterlimit="10"/>
+    <circle id="dot-top" cx="256" cy="64" r="14.5" fill="#ffffff"/>
+    <circle id="dot-bottom" cx="256" cy="448" r="14.5" fill="#ffffff"/>
+    <circle id="dot-left" cx="64" cy="256" r="14.5" fill="#828df6"/>
+    <circle id="dot-right" cx="448" cy="256" r="14.5" fill="#01cff9"/>
+    <circle id="mid-ring" cx="256" cy="256" r="153" fill="none" stroke="#828df6" stroke-width="10" stroke-miterlimit="10"/>
+    <path id="orbit-cyan-halo" d="M109.629 402.371 C77.215 369.958 116.472 278.149 197.31 197.31 C278.149 116.472 369.958 77.215 402.371 109.629 C434.785 142.042 395.528 233.851 314.69 314.69 C233.851 395.528 142.042 434.785 109.629 402.371 Z" fill="none" stroke="#1e2339" stroke-width="24" stroke-miterlimit="10"/>
+    <path id="orbit-cyan" d="M109.629 402.371 C77.215 369.958 116.472 278.149 197.31 197.31 C278.149 116.472 369.958 77.215 402.371 109.629 C434.785 142.042 395.528 233.851 314.69 314.69 C233.851 395.528 142.042 434.785 109.629 402.371 Z" fill="none" stroke="#01cff9" stroke-width="11" stroke-miterlimit="10"/>
+    <path id="orbit-orange-halo" d="M109.629 109.629 C142.042 77.215 233.851 116.472 314.69 197.31 C395.528 278.149 434.785 369.958 402.371 402.371 C369.958 434.785 278.149 395.528 197.31 314.69 C116.472 233.851 77.215 142.042 109.629 109.629 Z" fill="none" stroke="#1e2339" stroke-width="24" stroke-miterlimit="10"/>
+    <path id="orbit-orange" d="M109.629 109.629 C142.042 77.215 233.851 116.472 314.69 197.31 C395.528 278.149 434.785 369.958 402.371 402.371 C369.958 434.785 278.149 395.528 197.31 314.69 C116.472 233.851 77.215 142.042 109.629 109.629 Z" fill="none" stroke="#fe5b37" stroke-width="11" stroke-miterlimit="10"/>
+    <circle id="node-tr-halo" cx="403" cy="109" r="28" fill="#1e2339"/>
+    <circle id="node-bl-halo" cx="109" cy="403" r="28" fill="#1e2339"/>
+    <circle id="node-ul-halo" cx="111" cy="195" r="23" fill="#1e2339"/>
+    <circle id="node-lr-halo" cx="401" cy="317" r="23" fill="#1e2339"/>
+    <circle id="node-tr-orange" cx="403" cy="109" r="21.5" fill="#fe5b37"/>
+    <circle id="node-bl-cyan" cx="109" cy="403" r="21.5" fill="#01cff9"/>
+    <circle id="node-br-orange" cx="403" cy="403" r="21.5" fill="#fe5b37"/>
+    <circle id="node-ul-white" cx="111" cy="195" r="17" fill="#ffffff"/>
+    <circle id="node-lr-white" cx="401" cy="317" r="17" fill="#ffffff"/>
+    <circle id="center-ring" cx="256" cy="256" r="99" fill="#1e2339" stroke="#828df6" stroke-width="13" stroke-miterlimit="10"/>
+    <polyline id="prompt-chevron" points="209,222 245,256 209,290" fill="none" stroke="#ffffff" stroke-width="14" stroke-miterlimit="10"/>
+    <rect id="prompt-underscore" x="255" y="283" width="54" height="13" fill="#ffffff"/>
+  </g>
+</svg>

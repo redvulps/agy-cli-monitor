@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" width="96" height="96" alt="agy-cli-monitor logo">
+</p>
+
 # agy-cli-monitor
 
 A terminal sidebar for monitoring Antigravity CLI (`agy`) usage, token cache efficiency, quotas, and estimated API-equivalent USD costs. It is written purely with the Python 3 standard library, so there are no pip dependencies, no virtualenvs, and no build steps.
