@@ -1,0 +1,7 @@
+{
+  "name": "agy-cli-monitor",
+  "version": "0.1.0",
+  "description": "Persistent terminal sidebar and cost/quota monitor for Antigravity CLI (Python stdlib)",
+  "author": "Fabio Pereira",
+  "repository": "https://github.com/redvulps/agy-cli-monitor"
+}

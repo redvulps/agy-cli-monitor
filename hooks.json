@@ -1,0 +1,32 @@
+{
+  "agy-cli-monitor": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./bin/agy-hook",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./bin/agy-hook",
+        "timeout": 5
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./bin/agy-hook",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./bin/agy-hook",
+        "timeout": 5
+      }
+    ]
+  }
+}
